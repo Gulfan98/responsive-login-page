@@ -9,8 +9,8 @@ A responsive login page built using HTML and CSS.
 - Form validation
 
 ## Live Demo
-[View Login Page](https://gulfan98.github.io/MyProject/login.html)
-
+- [Live Demo](https://gulfan98.github.io/responsive-login-page/)
+  
 ## Tech Stack
 - HTML
 - CSS
